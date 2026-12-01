@@ -11,3 +11,11 @@
 - `database/03_insert_data.sql` — тестілік мәліметтер
 - `database/04_queries.sql` — `SELECT`, `JOIN`, `GROUP BY`, `HAVING`, `CASE`, `UPDATE`, `DELETE` сұраныстары
 - `erd/library_erd.png` — ERD диаграммасы
+- reports/01_popular_books_and_authors.md
+- reports/02_overdue_and_fines.md
+- reports/03_reader_activity_and_stats.md
+- reports/04_branch_inventory_and_borrowings.md
+- reports/05_reservations_analysis.md
+- reports/06_payment_methods_report.md
+- reports/07_management_recommendations.md
+  
