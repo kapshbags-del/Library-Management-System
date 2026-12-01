@@ -18,4 +18,10 @@
 - reports/05_reservations_analysis.md
 - reports/06_payment_methods_report.md
 - reports/07_management_recommendations.md
+
+
+
+ <img width="965" height="604" alt="image" src="https://github.com/user-attachments/assets/92f11413-f5e3-4645-bafc-44d22c89dd55" />
+
+
   
